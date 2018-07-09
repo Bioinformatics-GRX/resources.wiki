@@ -14,6 +14,7 @@
 
 ### [Bioinformatics Resources](https://github.com/Bioinformatics-GRX/resources/wiki/Bioinformatics-resources)
 - [Rosalind](https://github.com/Bioinformatics-GRX/resources/wiki/Rosalind:--A-platform-for-learning-bioinformatics)
+- [SequenceNG](https://github.com/Bioinformatics-GRX/resources/wiki/sequenceng)
 ***
 #### Páginas en español (SP)
 
