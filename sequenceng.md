@@ -1,6 +1,6 @@
 # SequenceNG
 
-![Logo](https://github.com/BioinformaticsGRX/resources/blob/master/sequeng.png)
+![Logo](https://github.com/Bioinformatics-GRX/resources/blob/master/sequeng.png)
 
 SequenceNG is an interactive learning resource for next-generation sequencing (NGS) techniques. 
 
