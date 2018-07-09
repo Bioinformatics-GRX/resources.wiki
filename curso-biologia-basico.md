@@ -6,4 +6,4 @@ En este caso, linkeamos a una página muy completa, con mucha información para 
 
 Tambien viene con enlaces a la proteopedia
 
-![Curso Biología Básico](http://www.bionova.org.es/)
+[Curso Biología Básico](http://www.bionova.org.es/)
