@@ -7,7 +7,7 @@
 ***
 
 ### [Biology resources](https://github.com/Bioinformatics-GRX/resources/wiki/Biology-resources)
-*
+- [Proteopedia](https://github.com/Bioinformatics-GRX/resources/wiki/proteopedia)
 
 ### [Computer Science resources](https://github.com/Bioinformatics-GRX/resources/wiki/Computer-Science-resources-(SP))
 * 
@@ -20,6 +20,7 @@
 
 ### [Recursos de biología](https://github.com/Bioinformatics-GRX/resources/wiki/Biology-resources-(SP))
 - [Curso de biología básico](https://github.com/Bioinformatics-GRX/resources/wiki/curso-biologia-basico)
+- [Proteopedia](https://github.com/Bioinformatics-GRX/resources/wiki/proteopedia)
 
 ### [Recursos de informática](https://github.com/Bioinformatics-GRX/resources/wiki/Computer-Science-resources-(SP))
 * 
