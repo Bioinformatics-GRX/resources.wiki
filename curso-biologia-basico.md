@@ -1,4 +1,4 @@
-# CURSO DE BIOLOGÍA
+# Curso de Biología
 
 ![](https://github.com/Bioinformatics-GRX/resources/blob/master/curso-biologia-basico.png)
 
